@@ -1,0 +1,178 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #333;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background-color: #2d2d2d;
+}
+
+.logo {
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #00bcd4;
+}
+
+.hero {
+  background-color: #eee;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-image: url("D:/Downloads/headerbg.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-text h1 {
+  font-size: 60px;
+  letter-spacing: 4px;
+  color: #2d2d2d;
+}
+
+.hero-text p {
+  margin: 20px 0;
+  font-size: 18px;
+  color: whitesmoke;
+}
+
+.hero-text button {
+  background-color: transparent;
+  border: 2px solid #00bcd4;
+  padding: 10px 30px;
+  border-radius: 3px;
+  color: #00bcd4;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.hero-text button:hover {
+  background-color: #00bcd4;
+  color: #fff;
+}
+.about {
+  padding: 80px 20px;
+}
+
+.about h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.about p {
+  width: 60%;
+  margin: 0 auto;
+  color: #777;
+  font-size: 16px;
+}
+.services {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 80px;
+  background-color: #f9f9f9;
+}
+
+.service-box {
+  width: 300px;
+  padding: 30px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.service-box h3 {
+  color: #00bcd4;
+  margin-bottom: 10px;
+}
+
+
+.portfolio {
+  padding: 80px 20px;
+}
+
+.images {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 40px;
+  padding: 0 100px;
+}
+
+.img-box {
+  background-color: #ddd;
+  height: 200px;
+  border-radius: 5px;
+}
+
+.contact {
+  background-color: #f4f4f4;
+  padding: 80px 20px;
+  background-image: url("D:/Downloads/contactbg.png");
+
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  margin: 0 auto;
+  gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 15px;
+}
+
+.contact button {
+  background-color: #00bcd4;
+  border: none;
+  padding: 12px;
+  color: white;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.contact button:hover {
+  background-color: #009bb3;
+}
+footer {
+    background-color: #2d2d2d;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    }
+
